@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>岭下居 · 飞行之家天文台店｜西涌住宿 · 天文台代约 · 望鱼岭打卡</title>
+<meta name="description" content="深圳西涌新屋村119号，20间客房可包栋。住店可代约天文台名额，步行去望鱼岭拍照打卡。订房 190 6808 8520。">
+<style>
+  :root{
+    --ink:#1b1b1b;
+    --sub:#6b6b6b;
+    --line:#e8e4dd;
+    --bg:#fbfaf7;
+    --accent:#b4552d;
+    --sea:#1f5d6b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;-webkit-font-smoothing:antialiased;
+  }
+  img,video{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+
+  /* 顶部 */
+  .bar{
+    position:sticky;top:0;z-index:20;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:12px 20px;background:rgba(251,250,247,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .bar .name{font-size:15px;font-weight:700;letter-spacing:.4px;}
+  .bar .name small{display:block;font-weight:400;font-size:11px;color:var(--sub);letter-spacing:1px;}
+  .bar .call{
+    flex:none;background:var(--accent);color:#fff;border-radius:999px;
+    padding:8px 16px;font-size:13px;font-weight:600;white-space:nowrap;
+  }
+
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px;}
+  section{padding:56px 0 8px;}
+
+  /* 首屏 */
+  .hero{position:relative;color:#fff;overflow:hidden;}
+  .hero img{width:100%;height:min(72vh,620px);object-fit:cover;}
+  .hero .mask{
+    position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.05) 40%,rgba(0,0,0,.72) 100%);
+  }
+  .hero .txt{position:absolute;left:0;right:0;bottom:0;padding:0 24px 34px;}
+  .hero h1{font-size:clamp(26px,6vw,44px);line-height:1.28;font-weight:800;letter-spacing:.5px;}
+  .hero p{margin-top:10px;font-size:14px;color:rgba(255,255,255,.88);max-width:34em;}
+  .hero .addr{margin-top:6px;font-size:12.5px;color:rgba(255,255,255,.7);letter-spacing:1px;}
+
+  .kicker{font-size:12px;letter-spacing:3px;color:var(--accent);font-weight:700;}
+  h2{font-size:clamp(21px,4.4vw,28px);font-weight:800;line-height:1.4;margin-top:8px;}
+  .lead{margin-top:12px;font-size:15px;color:#3a3a3a;max-width:38em;}
+
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px;}
+  .grid4 figure{border-radius:12px;overflow:hidden;background:#eee;}
+  .grid4 img{width:100%;aspect-ratio:3/4;object-fit:cover;}
+  .grid4 figcaption{font-size:12px;color:var(--sub);padding:7px 9px;background:#fff;}
+  .grid3 figure{border-radius:12px;overflow:hidden;background:#eee;}
+  .grid3 img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+  .grid3 figcaption{font-size:12px;color:var(--sub);padding:7px 9px;background:#fff;}
+
+  .facts{margin-top:22px;border-top:1px solid var(--line);}
+  .facts div{
+    display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px;
+  }
+  .facts dt{flex:none;width:70px;color:var(--sub);font-size:13px;letter-spacing:1px;}
+  .facts dd{flex:1;}
+
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--ink);color:#fff;border-radius:999px;
+    padding:12px 22px;font-size:15px;font-weight:600;margin-top:22px;
+  }
+  .btn.ghost{background:transparent;color:var(--ink);border:1px solid #cfc9bf;font-weight:500;}
+
+  .shot{margin-top:22px;border-radius:14px;overflow:hidden;}
+  .shot img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px;}
+  .two figure{border-radius:14px;overflow:hidden;}
+  .two img{width:100%;aspect-ratio:3/4;object-fit:cover;}
+  .two.wide img{aspect-ratio:4/3;}
+  .two figcaption{font-size:12.5px;color:var(--sub);margin-top:8px;}
+
+  .video{margin-top:22px;border-radius:14px;overflow:hidden;background:#000;}
+  .video video{width:100%;aspect-ratio:16/9;object-fit:cover;}
+
+  .note{margin-top:14px;font-size:12.5px;color:var(--sub);}
+
+  .season{width:100%;border-collapse:collapse;margin-top:22px;font-size:13.5px;}
+  .season th,.season td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top;}
+  .season th{background:#f6f2ea;font-weight:700;white-space:nowrap;}
+  .season td:first-child{white-space:nowrap;font-weight:600;color:var(--ink);}
+
+  footer{
+    margin-top:56px;padding:34px 20px 46px;border-top:1px solid var(--line);
+    text-align:center;font-size:13.5px;color:var(--sub);
+  }
+  footer .big{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:1px;margin:6px 0 10px;}
+
+  @media (max-width:640px){
+    section{padding:44px 0 6px;}
+    .grid3{grid-template-columns:1fr 1fr;}
+    .grid4{grid-template-columns:1fr 1fr;}
+    .facts dt{width:62px;font-size:12.5px;}
+    .hero img{height:64vh;}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="name">岭下居 · 飞行之家<small>西涌 · 天文台店</small></div>
+  <a class="call" href="tel:19068088520">订房 190 6808 8520</a>
+</div>
+
+<header class="hero">
+  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OX9RbPd5PopBNaxZ0dOc1aaSnhd" alt="西涌山脊上俯瞰海湾">
+  <div class="mask"></div>
+  <div class="txt">
+    <h1>西涌住一晚<br>山、海、星都看到</h1>
+    <p>20 间客房，两栋小楼，可整栋包下。步行 800 米到沙滩，1 公里到天文台接驳站。</p>
+    <div class="addr">深 圳 · 大 鹏 · 西 涌 新 屋 村 119 号</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- 01 -->
+  <section id="rooms">
+    <div class="kicker">0 1</div>
+    <h2>房型与预约</h2>
+    <p class="lead">三床房 3 间、双床房 14 间、大床房 3 间；另有粉楼整栋（3 间 5 床）与海赛尔楼包栋（可住 9–15 人，带麻将桌）。房型与当日价格，电话里给最快。</p>
+
+    <div class="grid4">
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NM0DbLgIootRcqxDuyxcfJaZn6d" alt="双床房 榻榻米">
+        <figcaption>双床房 · 1.5m ×2 带榻榻米</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ia8qb4TYKoQUtcx8qmAcZWV3npD" alt="双床房">
+        <figcaption>双床房 · 1.5m ×2 带茶桌</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RYZlbXLQhoKZwtxLASLcLzskn6g" alt="三床房">
+        <figcaption>三床房 · 三人同行</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Mm7Cbkq8aocdcxxGguRcvdTQnDf" alt="大床房">
+        <figcaption>大床房 · 1.8m 特大床</figcaption>
+      </figure>
+    </div>
+
+    <div class="shot">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hgx7b1KxUoClXLxoEcAcqjkqnpd" alt="大堂会客厅">
+    </div>
+    <p class="note">大堂会客厅 · 幕布一拉能开会看片，十来个人坐得下</p>
+
+    <dl class="facts">
+      <div><dt>房量</dt><dd>20 间 / 40 个床位，两栋可分开也可整包</dd></div>
+      <div><dt>距离</dt><dd>沙滩 800 米，天文台接驳站 960 米</dd></div>
+      <div><dt>价格</dt><dd>随季节浮动，电话或微信报当日价</dd></div>
+    </dl>
+
+    <a class="btn" href="tel:19068088520">打电话订房 · 190 6808 8520</a>
+  </section>
+
+  <!-- 02 -->
+  <section id="observatory">
+    <div class="kicker">0 2</div>
+    <h2>天文台预约 · 管家代约</h2>
+    <p class="lead">天文楼、综合楼和栈道上半段要提前预约，名额免费但很抢手。住店客人跟管家说一声，我们帮你约，约到了再安排当天怎么走。</p>
+
+    <div class="two wide">
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OhVObSAvio8gZ3xDJ1Pcak2tn4g" alt="暗夜天文馆">
+        <figcaption>暗夜天文馆 · 接驳车从这儿发</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OZjQbLerDoeZ6Axne1RcDnL7n9f" alt="天文台栈道下的海岸线">
+        <figcaption>观海栈道下的海岸线 · 公共段免预约</figcaption>
+      </figure>
+    </div>
+
+    <div class="shot">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P7yCbe5M2oJfoixnZnlcCO32n4V" alt="天文台双圆顶航拍">
+    </div>
+    <p class="note">天文台双圆顶 · 三面环海，观海栈道就从脚下绕过去</p>
+
+    <dl class="facts">
+      <div><dt>名额</dt><dd>每天 300 人（上下午各 150），免费；每周一 10:00 一次放出当周二到周日的号，约满即止</dd></div>
+      <div><dt>怎么约</dt><dd>「深圳天文」公众号菜单栏预约，要填身份证号，当天凭证件入场；同一身份证一年最多约 3 次，爽约 2 次当年就不能再约</dd></div>
+      <div><dt>开放</dt><dd>周二至周日 09:00–12:00、14:30–17:30；12:00–14:30 室内场馆闭馆；周一闭馆维护，不分节假日</dd></div>
+      <div><dt>栈道</dt><dd>观海栈道公共段不用预约、免费，从 P1 停车场上去；预约区在 2 号岗亭扫码入场</dd></div>
+      <div><dt>接驳</dt><dd>暗夜天文馆换乘站 ↔ 天文台换乘站，2.62 公里，单程 5 元，09:30–18:30</dd></div>
+      <div><dt>观星</dt><dd>西涌是国际暗夜社区，村里灯光少，院子、楼顶抬头就是整片星</dd></div>
+    </dl>
+
+    <p class="lead" style="margin-top:26px;font-size:14.5px;color:var(--sub)">东西涌徒步 · 实拍视频</p>
+    <div class="video">
+      <video controls playsinline preload="none" poster="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FyvFbpEFPoWEF8xScV2ce9lVn0c">
+        <source src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PScAbkLQ0oadevx31YCc05GjnPd" type="video/mp4">
+      </video>
+    </div>
+    <p class="note">从西涌走到东涌，海岸线一路翻礁石、爬坡、下到海滩；全程有人带队走更稳，穿防滑鞋、带足水。</p>
+  </section>
+
+  <!-- 03 -->
+  <section id="cliff">
+    <div class="kicker">0 3</div>
+    <h2>望鱼岭 · 拍照打卡</h2>
+    <p class="lead">从店里走到暗夜天文馆（约 960 米），在门口坐望鱼岭接驳车上崖顶，车程 10 分钟。私家车不能自驾上崖顶，山脚社康服务中心停车免费。</p>
+
+    <div class="grid3">
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TKNLboQZqoPSgqxOKVBcYbYtnFb" alt="BAMBOO HOUSE 木框门头">
+        <figcaption>木框观景台 · 站进去就是画框</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UmLMb0KseoSeBuxVJybchAOpnne" alt="崖边躺椅">
+        <figcaption>崖边躺椅 · 躺着看整片海</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Lo5ZbTseqoi0DDxdhq1cN4Jonzp" alt="山脊栈道">
+        <figcaption>山脊栈道 · 拍全身最出片</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UQ3JbkldPoSMUaxpq41cDlgPnUO" alt="崖顶平台日落">
+        <figcaption>崖顶平台 · 日落前一小时</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CTWcbuRWco0Qu2xP0GKchsDMn6g" alt="望鱼岭海蚀拱">
+        <figcaption>崖边海蚀拱 · 逆光剪影最好看</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hn1IbfqA2oQWcRxpJTscPkGGnnN" alt="望鱼岭上山入口">
+        <figcaption>CLIFF THEATER · 上山入口</figcaption>
+      </figure>
+    </div>
+
+    <dl class="facts">
+      <div><dt>接驳</dt><dd>社康服务中心（暗夜天文馆对面）↔ 望鱼岭山顶，单程 15 元、往返 25 元，约 20 分钟一班；上山首班 8:00，下山末班约 19:00，以现场为准</dd></div>
+      <div><dt>两家店</dt><dd>BAMBOO HOUSE 有 270° 露台，CLIFF THEATER 是阶梯看台；都需消费入座，饮品多在 35–60 元</dd></div>
+      <div><dt>机位</dt><dd>木框观景台拍剪影，栈道拍全身，看海平台留日落；日落前 1 小时光线最柔</dd></div>
+      <div><dt>穿搭</dt><dd>浅色裙装或白衬衫最出片；崖边风大，带件外套</dd></div>
+      <div><dt>福利</dt><dd>住店客人免费精修美拍 3 张，入住时跟管家约时间</dd></div>
+    </dl>
+
+    <div class="two wide">
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Um6GbQBAZoYPXhxGmMFc56MSnmf" alt="BAMBOO HOUSE 饮品">
+        <figcaption>崖顶那杯 · BAMBOO HOUSE</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Xk61bh0OcoDzLLxODT0ce2KUnJy" alt="望鱼岭接驳车">
+        <figcaption>望鱼岭接驳车 · 暗夜天文馆门口上车</figcaption>
+      </figure>
+    </div>
+
+    <div class="shot">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N1SYbXiF2ovtpJxkbjucnbwknPe" alt="西涌夜空与流星">
+    </div>
+    <p class="note">天黑得早的那几个月，拍完日落回到店里，院子里的炉子刚好生好。</p>
+  </section>
+
+<!-- 院落 -->
+  <section id="house">
+    <div class="kicker">0 4</div>
+    <h2>前台、院子和晚上的灯</h2>
+    <p class="lead">进门先到吧台，冰柜、茶和花都在这儿。院子是中间那块，桌子和灯串都归住客用；天黑以后灯一开，是另一个样子。</p>
+    <div class="grid3">
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Bkb1bN2g6oaBDGxm03hcWONNn4f" alt="前台吧台">
+        <figcaption>前台吧台 · 暖光吊灯</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Hs1TbBOThovKiPxaCRscYdU6nih" alt="院子">
+        <figcaption>院子 · 花架与灯串</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XakxbBnA3o3TBmxOuPHcCqB1nSg" alt="夜间灯光">
+        <figcaption>入夜 · 灯亮起来的院子</figcaption>
+      </figure>
+    </div>
+    <div class="shot">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YLCebCSuDot2gaxquJdcEXJinbc" alt="露台桌椅">
+    </div>
+    <p class="note">院子里的长桌 · 烧烤、聊天、看星星都在这儿</p>
+  </section>
+
+<!-- 沿途 -->
+  <section id="scenery">
+    <div class="kicker">0 5</div>
+    <h2>沿路随手拍</h2>
+    <div class="grid3">
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TFcxb3YiGoe9VmxFDpCcWE9gnYe" alt="天文台栈道俯瞰">
+        <figcaption>天文台栈道 · 俯瞰西涌湾</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KxGzb8Ndeomj89xP9oYc6yAfn8g" alt="礁石上的日落">
+        <figcaption>礁石边 · 一轮落日</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZkBubah6aoyquExJm6tcIQYCnPl" alt="海面与远处小岛">
+        <figcaption>海面 · 远处是情人岛</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/V6dvbGeICoLKrdxMkNEc3GpynGg" alt="西涌海湾">
+        <figcaption>海湾 · 沙滩一路拐出去</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IndcbUJLTo089mxUsJHcgNQ0nbf" alt="岭下居门口">
+        <figcaption>门口 · 蓝柱子认出这条巷子</figcaption>
+      </figure>
+    </div>
+    <p class="note">图片为现场实景与网络实景参考，正式对外建议换成自家实拍。</p>
+  </section>
+
+<!-- 赶海 -->
+  <section id="clam">
+    <div class="kicker">0 6</div>
+    <h2>西涌赶海 · 潮汐与海产</h2>
+    <p class="lead">赶海看潮不看天。农历初一、十五前后是大潮，低潮前后 2 小时最适合；出发前在「潮汐表精灵」小程序或深圳气象局查西涌/大鹏的潮位，潮高越低越好。</p>
+
+    <div class="grid3">
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UJdgbjUhLoZmtFxmsD2cPoEOntd" alt="西涌4号沙滩礁石区">
+        <figcaption>4 号沙滩两侧礁石区 · 退潮后露出</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Pydmbjs3uoEIRXxMd74ckuyenCg" alt="礁石上的小螃蟹和螺">
+        <figcaption>石缝里的小蟹和螺 · 翻石头要轻</figcaption>
+      </figure>
+      <figure>
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RWb8bVtE0odXKoxuXcLcrAi3nig" alt="小朋友在沙滩挖蛤蜊">
+        <figcaption>平缓沙面 · 挖花蛤、白蛤</figcaption>
+      </figure>
+    </div>
+
+    <table class="season">
+      <tr><th>时令</th><th>常见海产（仅供参考，看当年水温与潮位）</th></tr>
+      <tr><td>春 · 3–5 月</td><td>石头蟹较肥；海胆春末夏初最肥美。<b>注意：西涌海胆是人工养殖，禁止捕捞，只能看不能抓。</b></td></tr>
+      <tr><td>夏 · 6–8 月</td><td>花蛤、白蛤最肥（6 月下旬到 8 月中旬）；小螃蟹、螺、寄居蟹多。伏季休渔（约 5/1–8/16）主要管渔船作业，手工零星采集也要遵守现场规定，不用网具、不大量采捕。</td></tr>
+      <tr><td>秋 · 9–11 月</td><td>花蟹（梭子蟹）农历十月初前后最肥；贝类仍有，具体以当天收获为准。</td></tr>
+      <tr><td>全年</td><td>礁石区常见小螃蟹、辣螺/塔螺等螺、寄居蟹、海星、藤壶；能不能吃看品种，不认识的不要吃。</td></tr>
+    </table>
+
+    <dl class="facts">
+      <div><dt>点位</dt><dd>4 号沙滩两侧礁石区找蟹、螺、青口；平缓沙面往沙里挖 3–4 厘米找花蛤、白蛤。开放范围和警示牌以现场为准。</dd></div>
+      <div><dt>装备</dt><dd>溯溪鞋或防滑鞋（别光脚、别穿拖鞋，生蚝壳和藤壶很锋利）、厚手套、小桶、小铲或夹子。</dd></div>
+      <div><dt>安全</dt><dd>涨潮前撤离，不单独走远、不爬湿滑礁石；暴雨或赤潮后贝类可能含毒素，不建议食用；鸡心螺、织纹螺等有毒螺不碰、不吃。</dd></div>
+      <div><dt>红线</dt><dd>不抓养殖海胆、不进红树林和保护区、不采保护物种、不用网具和破坏性工具；休渔与采捕规定以渔业部门和现场公告为准。</dd></div>
+      <div><dt>管家</dt><dd>当天潮汐、去哪个滩、带什么工具，出发前可打电话问管家：190 6808 8520。</dd></div>
+    </dl>
+    <p class="note">以上为公开攻略与法规信息整理，海产肥瘦和能否采捕以现场公告、渔业部门规定为准；配图为网络实景参考，建议换成自家客人实拍。</p>
+  </section>
+
+</main>
+
+<footer>
+  <div>岭下居 · 飞行之家（天文台店）</div>
+  <div class="big">190 6808 8520</div>
+  <div>微信同号 · 订房 / 约天文台 / 约拍照都可以直接打</div>
+  <div style="margin-top:10px">深圳市大鹏新区西涌新屋村 119 号</div>
+</footer>
+
+</body>
+</html>
