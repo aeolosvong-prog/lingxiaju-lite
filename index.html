@@ -21,7 +21,7 @@
     font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
     line-height:1.75;-webkit-font-smoothing:antialiased;
   }
-  img,video{display:block;max-width:100%;}
+  img,video{display:block;max-width:100%;height:auto;}
   a{color:inherit;text-decoration:none;}
 
   /* 顶部 */
@@ -43,7 +43,7 @@
 
   /* 首屏 */
   .hero{position:relative;color:#fff;overflow:hidden;}
-  .hero img{width:100%;height:min(72vh,620px);object-fit:cover;}
+  .hero img{width:100%;height:auto;max-height:72vh;object-fit:cover;object-position:center 42%;}
   .hero .mask{
     position:absolute;inset:0;
     background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.05) 40%,rgba(0,0,0,.72) 100%);
@@ -139,7 +139,10 @@
     .grid4{grid-template-columns:1fr 1fr;}
     .gallery{columns:2;}
     .facts dt{width:62px;font-size:12.5px;}
-    .hero img{height:64vh;}
+    .hero img{height:48vh;min-height:300px;object-position:center 45%;}
+    .hero .txt{padding:0 18px 26px;}
+    .hero h1{font-size:27px;}
+    .hero p{font-size:13px;}
   }
 </style>
 </head>
@@ -151,7 +154,7 @@
 </div>
 
 <header class="hero">
-  <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OX9RbPd5PopBNaxZ0dOc1aaSnhd" alt="西涌山脊上俯瞰海湾">
+  <img src="xichong-panorama.jpg" alt="西涌海湾与情人岛全景">
   <div class="mask"></div>
   <div class="txt">
     <h1>西涌住一晚<br>山、海、星都看到</h1>
